@@ -1,0 +1,13 @@
+Term 0: Calculated = 0, Expected = 0 -> Match: true
+Term 1: Calculated = 1, Expected = 1 -> Match: true
+Term 2: Calculated = 1, Expected = 1 -> Match: true
+Term 3: Calculated = 2, Expected = 2 -> Match: true
+Term 6: Calculated = 8, Expected = 8 -> Match: true
+Term 7: Calculated = 13, Expected = 13 -> Match: true
+Term 6: Calculated = 8, Expected = 99 -> Match: false
+Error: Invalid input.Blank line detected.
+Error: Invalid input. Please enter two integers (term and expected value).
+Error: Invalid input. Please enter two integers (term and expected value).
+Error: Term number cannot be negative.
+Error: Invalid input. Please enter two integers (term and expected value).
+Error: Invalid input. Please enter two integers (term and expected value).
